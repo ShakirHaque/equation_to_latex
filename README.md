@@ -72,3 +72,4 @@ export default defineConfig([
 ])
 ```
 # equation_to_latex
+# equation_to_latex
